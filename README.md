@@ -1,7 +1,7 @@
 # Your Alarm Clock's Resignation Letter, In One Line
 
-![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/egisiqotuje08/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2-r0348/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/egisiqotuje08/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2-r0348/reward.svg)
+![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/egisiqotuje08/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/rank.svg)
+![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/egisiqotuje08/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/reward.svg)
 
 Entry for the make.fun competition *Your Alarm Clock's Resignation Letter, In One Line*.
 
